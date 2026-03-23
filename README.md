@@ -112,6 +112,6 @@ Neste projeto foram aplicados conceitos importantes como:
 
 ##  Autor
 
-Projeto desenvolvido por [Bruna Ritielli]
+Projeto desenvolvido por Bruna Ritielli
 
-Este projeto foi construído durante meus estudos em Machine Learning, com base na metodologia ensinada por Teo Me Why, sendo adaptado e estruturado por mim como um pipeline completo voltado para problemas reais de negócio.
+Este projeto foi construído durante estudos em Machine Learning, com base na metodologia ensinada por Teo Me Why, sendo adaptado e estruturado como um pipeline completo voltado para soluções de problemas reais de negócio.
